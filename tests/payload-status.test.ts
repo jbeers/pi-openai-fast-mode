@@ -87,6 +87,7 @@ describe.each(
       "gpt-6-luna",
       "gpt-6.2-astra",
       "gpt-6.2-sol",
+      "gpt-6.3-astra",
     ].map((id) => ({ provider, id })),
   ),
 )("$id on $provider", (model) => {
